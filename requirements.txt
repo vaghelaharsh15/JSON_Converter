@@ -1,0 +1,25 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# PDF - digital
+pdfplumber
+pypdf
+
+# PDF - scanned (rasterise pages)
+pymupdf
+
+# Images & OCR
+Pillow
+pytesseract
+# Also install Tesseract OCR engine:
+#   Linux : sudo apt install tesseract-ocr
+#   macOS : brew install tesseract
+#   Windows: https://github.com/UB-Mannheim/tesseract/wiki
+
+# Excel / Spreadsheets
+pandas
+openpyxl
+xlrd
+odfpy
